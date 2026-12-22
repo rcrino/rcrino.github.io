@@ -1,6 +1,13 @@
 {
   "publications": [
     {
+      "id": "w004",
+      "title": "The China Shock and Employment Concentration within Local Labor Markets",
+      "citation": "B.E. Journal of Economic Analysis and Policy, forthcoming, 2026",
+      "paperUrl": "https://www.degruyterbrill.com/document/doi/10.1515/bejeap-2026-0207/html",
+      "voxeuUrl": ""
+    },
+    {
       "id": "p001",
       "title": "Artificial Intelligence and Jobs: Evidence from US Commuting Zones",
       "citation": "with A. Bonfiglioli, G. Gancia and I. Papadakis · Economic Policy, 2025, 40(121), 145–194",
@@ -198,13 +205,6 @@
     }
   ],
   "working": [
-    {
-      "id": "w004",
-      "title": "The China Shock and Employment Concentration within Local Labor Markets",
-      "citation": "CEPR Discussion Paper 22201 · This version: November 2026",
-      "paperUrl": "papers/china-shock-employment-concentration.pdf",
-      "voxeuUrl": ""
-    },
     {
       "id": "w001",
       "title": "Data, Power and Emissions: The Environmental Cost of AI",
